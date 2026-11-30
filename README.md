@@ -36,7 +36,7 @@ Reading gprMax output meant editing a text file, re-running an FDTD solver from 
 
 A tool that quietly tunes itself toward the expected answer is worse than no tool.
 
-**[Write-up, figures and validation](https://alphaleporus.github.io/gsoc-2026-gprmax/)** · **[source](https://github.com/alphaleporus/gsoc-2026-gprmax)**
+**[Write-up, figures and validation](https://alphaleporus.github.io/gsoc-2026-gprmax/)** · **[try a notebook in the browser](https://alphaleporus.github.io/gprmax-marimo-demo/)** · **[pull requests](https://github.com/gprMax/gprMax/pulls?q=is%3Apr+author%3Aalphaleporus)**
 
 ---
 
@@ -46,23 +46,25 @@ A tool that quietly tunes itself toward the expected answer is worse than no too
 
 <img src="assets/tooth-ai.jpg" alt="A panoramic dental radiograph with Mask R-CNN instance masks drawn over individual teeth, each labelled with a tooth number and a finding: caries, anomaly, or filling." width="92%">
 
-<sub>Tooth-AI reading a panoramic radiograph. Each mask is a separate instance, labelled with its tooth number and what was found there.</sub>
+<sub>ToothAI reading a panoramic radiograph. Each mask is a separate tooth, labelled with its number and what was found there.</sub>
 
 </div>
 
 | | |
 |---|---|
-| **Tooth-AI** | Dental OPG analysis with Mask R-CNN instance segmentation and FDI tooth numbering, separating caries, restorations and anomalies per tooth. Under Prof. Nisha Auti, C-CAMP Inter-Institutional Biomedical Innovations Programme. Paper in preparation. |
+| **[ToothAI](https://github.com/alphaleporus/ToothAI)** · [live demo](https://toothai.duckdns.org) | Reads a panoramic dental X-ray: masks every tooth, numbers it in FDI notation, maps caries and restorations to it and writes the report. Trialled at Bharati Vidyapeeth Dental College & Hospital, Pune. Software copyright registered with the Government of India. The second numbering engine gets 85.8% of teeth right on 117 held-out X-rays, up from 61.6% for the one in the paper. Under Prof. Nisha Auti, C-CAMP Inter-Institutional Biomedical Innovations Programme. |
+| **[FleetFusion](https://github.com/alphaleporus/hoponcode)** | When a truck stops, prices the delay against the customer's contract and recommends the cheapest way to recover. It reads the GPS trackers a fleet already has (Traccar or plain HTTP) instead of replacing their system; that integration layer was my part. Team HopOnCode. First place, GenAIverse national hackathon. |
+| **[गतिFlow](https://github.com/alphaleporus/gatiflow---ai-based-traffic-management-system)** | Traffic control room dashboard: live TomTom congestion over OpenStreetMap, junction camera feeds and manual signal override. React and TypeScript, team of five. |
+| **[A-scan explorer](https://alphaleporus.github.io/gprmax-marimo-demo/)** | One of my GSoC notebooks running in the browser through WebAssembly. Overlay two radar traces, subtract the background, apply gain. Nothing to install. |
 | **OsteoVision** | EfficientNet-B0 imaging branch fused with a tabular MLP for clinical risk prediction. AUC-ROC 0.972, per-class threshold tuning, MC Dropout for uncertainty. |
-| **FleetFusion** | First place, GenAIverse national hackathon. |
 
 ## Contributions
 
 | | |
 |---|---|
-| [sktime](https://github.com/sktime/sktime) | MAAPE and MSLE forecasting metrics, `NaiveForecaster` documentation, forecasting performance — [#9140](https://github.com/sktime/sktime/pull/9140) [#9095](https://github.com/sktime/sktime/pull/9095) [#9086](https://github.com/sktime/sktime/pull/9086) [#9295](https://github.com/sktime/sktime/pull/9295) |
-| [mllam/neural-lam](https://github.com/mllam/neural-lam) | Sphinx autodoc harness for the documentation build — [#428](https://github.com/mllam/neural-lam/pull/428) [#442](https://github.com/mllam/neural-lam/pull/442) |
-| [Jenkins](https://github.com/jenkinsci) | ARM64 CI/CD fix — #1381 |
+| [sktime](https://github.com/sktime/sktime) | MAAPE and MSLE forecasting metrics, `NaiveForecaster` documentation, forecasting performance · [#9140](https://github.com/sktime/sktime/pull/9140) [#9095](https://github.com/sktime/sktime/pull/9095) [#9086](https://github.com/sktime/sktime/pull/9086) [#9295](https://github.com/sktime/sktime/pull/9295) |
+| [mllam/neural-lam](https://github.com/mllam/neural-lam) | Sphinx autodoc harness for the documentation build · [#428](https://github.com/mllam/neural-lam/pull/428) [#442](https://github.com/mllam/neural-lam/pull/442) |
+| [Jenkins](https://github.com/jenkinsci) | ARM64 CI/CD fix · #1381 |
 | [OpenML](https://github.com/openml/openml-python) | [#1490](https://github.com/openml/openml-python/pull/1490) |
 | [marimo](https://github.com/marimo-team/marimo) | Upstream reports for reactive DAG bugs found during GSoC |
 
@@ -72,7 +74,7 @@ A tool that quietly tunes itself toward the expected answer is worse than no too
 
 **Corruption robustness in medical vision transformers.** How CLAHE preprocessing affects MedViT V1 and V2 across MedMNIST. Write-up in progress.
 
-**Bitcoin protocol development** through Bitshala's Mastering Bitcoin cohort.
+**Learning Bitcoin protocol development** with Bitshala.
 
 **Technical Head, CSI Bharati Vidyapeeth**, running technical programming for 250 students. Media and Cultural Head at ACES.
 
@@ -80,7 +82,7 @@ A tool that quietly tunes itself toward the expected answer is worse than no too
 
 <div align="center">
 <sub>
-<code>Python</code> <code>Java</code> <code>PyTorch</code> <code>NumPy</code> <code>SciPy</code> <code>scikit-learn</code> <code>marimo</code> <code>Plotly</code> <code>HDF5</code> <code>pytest</code>
+<code>Python</code> <code>Java</code> <code>TypeScript</code> <code>PyTorch</code> <code>Detectron2</code> <code>NumPy</code> <code>SciPy</code> <code>scikit-learn</code> <code>marimo</code> <code>Plotly</code> <code>HDF5</code> <code>pytest</code> <code>Docker</code>
 <br><br>
 Final-year Computer Engineering, Bharati Vidyapeeth College of Engineering, Pune. Graduating 2027.
 </sub>
