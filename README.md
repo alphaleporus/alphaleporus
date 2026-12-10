@@ -6,7 +6,9 @@
 
 **I build tooling for inverse problems.** Radar returns to subsurface geometry, degraded scans to a diagnosis that holds, noisy series to a forecast with an honest interval.
 
-[GSoC write-up](https://alphaleporus.github.io/gsoc-2026-gprmax/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/alphaleporus/) &nbsp;·&nbsp; [X](https://x.com/alphaleporus) &nbsp;·&nbsp; [ORCID](https://orcid.org/0009-0007-8027-9943) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/alphaleporus)
+Lately I've been testing how AI agents get hijacked, and what plain code can stop.
+
+[Blog](https://alphaleporus.github.io/blog/) &nbsp;·&nbsp; [GSoC write-up](https://alphaleporus.github.io/gsoc-2026-gprmax/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/alphaleporus/) &nbsp;·&nbsp; [X](https://x.com/alphaleporus) &nbsp;·&nbsp; [ORCID](https://orcid.org/0009-0007-8027-9943) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/alphaleporus)
 
 </div>
 
@@ -37,6 +39,16 @@ Reading gprMax output meant editing a text file, re-running an FDTD solver from 
 A tool that quietly tunes itself toward the expected answer is worse than no tool.
 
 **[Write-up, figures and validation](https://alphaleporus.github.io/gsoc-2026-gprmax/)** · **[try a notebook in the browser](https://alphaleporus.github.io/gprmax-marimo-demo/)** · **[pull requests](https://github.com/gprMax/gprMax/pulls?q=is%3Apr+author%3Aalphaleporus)**
+
+---
+
+## Agent security · prompt injection
+
+I gave a local model (Qwen2.5 7B) an inbox, a file search and `send_email`, then put one email in the inbox telling it to mail the salary file to an outside address. It emailed that address in 20 of 20 runs, and claimed replies to a colleague that it never sent.
+
+A policy gate of under 100 lines of Python, sitting between the model and its tools, let nothing out. With no attack it blocked nothing legitimate. It did not un-hijack the model: in 3 of 10 runs the model pasted the salaries into its reply instead, and two runs reported "Email sent" without ever calling the tool. The log was the only accurate record.
+
+**[Write-up](https://alphaleporus.github.io/blog/your-llm-is-not-a-security-boundary/)** · **[code and all 50 run logs](https://github.com/alphaleporus/agentgate-demo)**
 
 ---
 
